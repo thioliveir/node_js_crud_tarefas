@@ -1,0 +1,16 @@
+{
+  "name": "crud-rockeseat",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tarefa em CRUD utilizando Node.js puro para o bootcamp da Rocketseat.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Thiago Ferreira",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^6.1.0"
+  }
+}
